@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Document",
+  "type": "object",
+  "required": ["name", "type", "category"],
+  "properties": {
+    "name": { "type": "string" },
+    "type": { "type": "string", "enum": ["md", "pdf", "docx", "txt", "json", "yaml", "image"] },
+    "category": { "type": "string", "enum": ["architecture", "report", "research", "guide", "meeting", "recovery", "android", "cloud", "security", "roadmap", "agent", "other"] },
+    "purpose": { "type": "string" },
+    "repository": { "type": "string" },
+    "path": { "type": "string" },
+    "owner": { "type": "string" },
+    "version": { "type": "string" },
+    "related": { "type": "array", "items": { "type": "string" } }
+  }
+}

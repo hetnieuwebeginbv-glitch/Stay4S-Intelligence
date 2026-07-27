@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Repository",
+  "type": "object",
+  "required": ["name", "purpose", "language", "url", "status"],
+  "properties": {
+    "name": { "type": "string", "description": "Repository name" },
+    "purpose": { "type": "string", "description": "Primary purpose" },
+    "language": { "type": "string", "description": "Primary language" },
+    "framework": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "owner": { "type": "string" },
+    "branches": { "type": "array", "items": { "type": "string" } },
+    "dependencies": { "type": "array", "items": { "type": "string" } },
+    "status": { "type": "string", "enum": ["active", "archived", "inactive"] },
+    "documentation": { "type": "string" },
+    "risk": { "type": "string", "enum": ["low", "medium", "high"] }
+  }
+}
